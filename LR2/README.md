@@ -59,6 +59,4 @@
 
 ## Ссылка на проект
 
-После публикации на GitHub Pages ссылка на отчёт будет иметь вид:
-
 `https://mikhailgeras.github.io/labs/lab2/`
